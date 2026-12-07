@@ -1,3 +1,13 @@
+<script>
+  (function() {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("from") !== "a") {
+      location.replace("https://bonju-rudado-modesu." + "github.io/a/");
+    } else {
+      history.replaceState(null, "", location.pathname);
+    }
+  })();
+</script>
 <!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>創造は無限大</title><style>
 :root{--b:#f4f6f9;--c:#fff;--t:#1e293b;--m:#64748b;--p:#2563eb;--d:#e2e8f0;--s:0 2px 8px rgba(0,0,0,.06);--g:none}
 [data-theme="dark"]{--b:#0f172a;--c:#1e293b;--t:#f8fafc;--m:#94a3b8;--p:#3b82f6;--d:#334155;--s:0 4px 12px rgba(0,0,0,.3)}
